@@ -1,0 +1,126 @@
+.googlerapper{
+    width:100% ;
+    height:95vh ;
+    background-color:#ffffff;
+}
+.googlebody{
+    width:100% ;
+    height:50px ;
+    display: flex;
+    align-items: center;
+    justify-content:flex-end;
+}
+.googlebody p:first-child{
+    margin-right: 10px;
+    
+}
+.googlebody p:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.googlebodyimg{
+    width:100% ;
+    height:40%;
+    display: flex;
+    align-items:flex-end;
+    justify-content:center;
+}
+.googlebodyimg img{
+    width:70%;
+    height:65%;
+    object-fit: contain;
+}
+/* .googleinput{
+    width:100%;
+    height:10%;
+    display: flex;
+    align-items: flex-end;
+    justify-content:center ;
+} */
+/* .googleinput input{
+    width:80%;
+    height:60% ;
+    border-radius:12px;
+    padding:0 12px;
+    outline: none;
+    border:1px solid gray;
+} */
+.googleinput input::placeholder {
+      color: #999;
+      font-style:italic ;
+    }
+   .serchwraper{
+    width:80% ;
+    height:auto;
+    margin:15px auto;
+    display: flex;
+    align-items: center;
+    border-radius:30px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+   .serchicone,.serchmicrophone,.serchscaner{
+    height: 60px;
+    width: 10%;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    background-color:white;  
+ }
+
+   .serchicone{
+    border-top-left-radius:30px ;
+    border-bottom-left-radius:30px;
+   }
+   .serchscaner{
+    border-bottom-right-radius:30px;
+    border-top-right-radius:30px;
+   }
+   .serchinput{
+    width: 80%;
+    height: 55px;
+    background-color:white;
+   }
+   .serchinput input{
+    width:100%;
+    height:100%;
+    border:none;
+    outline:none;
+   }
+   .shortcutwrapper{
+    width:80%;
+    height:auto;
+    display:flex;
+    align-items: center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin:10px auto;
+   }
+   .shortcutcontainer{
+    width:70px;
+    height:70px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-direction:column;
+    padding:10px;
+    border-radius:10px;
+}
+.shortcutcontainer P{
+    text-transform: capitalize;
+}
+.shortcutcontainer:hover{
+    cursor: pointer;
+    background-color: #999;
+}
+   .shortcut1{
+    width:30px;
+    height: 30px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background-color:lab(77.34% 0 -0.01);
+   }
+   .shortcut1 i{
+    font-size:1.1rem;
+   }
